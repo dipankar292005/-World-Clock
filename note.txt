@@ -1,0 +1,1 @@
+ World Clock — Developed a fully animated world clock web application showing real-time timezones for 50+ global cities. Implemented dynamic city management, timezone conversion using the Intl API, theme switching, 12/24-hour formats, and smooth CSS animations with a responsive UI and persistent user settings.

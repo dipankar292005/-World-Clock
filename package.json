@@ -1,0 +1,53 @@
+{
+  "name": "animated-world-clock",
+  "version": "1.0.0",
+  "description": "A super animated digital clock displaying real-time across 50+ cities worldwide",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "clock",
+    "world-clock",
+    "timezone",
+    "real-time",
+    "animation",
+    "digital-clock",
+    "responsive",
+    "javascript",
+    "css-animation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/world-clock"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "features": {
+    "cities": "50+",
+    "themes": 3,
+    "timeFormats": 2,
+    "animations": "15+",
+    "responsive": true,
+    "offline": true,
+    "dependencies": 0
+  },
+  "browsers": [
+    "chrome >= 60",
+    "firefox >= 55",
+    "safari >= 12",
+    "edge >= 79"
+  ],
+  "documentationFiles": [
+    "README.md - Full documentation",
+    "QUICK-START.md - Quick start guide",
+    "ANIMATIONS.md - Animation showcase",
+    "FEATURES.md - Feature checklist",
+    "DOCS-INDEX.md - Documentation hub"
+  ]
+}

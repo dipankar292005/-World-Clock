@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 World Clock - Digital Time Display</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="title">🌍 World Clock</h1>
+            <p class="subtitle">Real-time digital time display across the globe</p>
+        </header>
+
+        <!-- Control Panel -->
+        <div class="control-panel">
+            <div class="control-group">
+                <label for="timeFormat">Time Format:</label>
+                <select id="timeFormat" class="format-select">
+                    <option value="12">12 Hour</option>
+                    <option value="24" selected>24 Hour</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="theme">Theme:</label>
+                <select id="theme" class="theme-select">
+                    <option value="dark">Dark</option>
+                    <option value="light">Light</option>
+                    <option value="neon">Neon</option>
+                </select>
+            </div>
+            <button class="add-city-btn" id="addCityBtn">+ Add City</button>
+        </div>
+
+        <!-- Search & Add City Modal -->
+        <div class="modal hidden" id="addCityModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Add a City</h2>
+                    <button class="close-btn" id="closeModal">&times;</button>
+                </div>
+                <input type="text" id="citySearch" class="city-search" placeholder="Search for a city...">
+                <div class="city-suggestions" id="citySuggestions"></div>
+            </div>
+        </div>
+
+        <!-- Clock Cards Container -->
+        <div class="clocks-container" id="clocksContainer">
+            <!-- Clock cards will be generated here -->
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Last updated: <span id="lastUpdated">Just now</span></p>
+            <p>⚡ Real-time updates every second</p>
+        </footer>
+    </div>
+
+    <script src="js/cities-data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
